@@ -1,0 +1,7 @@
+{
+  "name": "Kenya Mineral Predictor AI",
+  "description": "An AI-powered platform that uses geological data and mapping to predict the locations of valuable minerals across Kenya.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
